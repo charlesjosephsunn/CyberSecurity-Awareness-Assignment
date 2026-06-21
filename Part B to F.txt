@@ -1,0 +1,129 @@
+Part B: Password Security Review
+1. What makes a strong password?
+
+A strong password is long, unique, and difficult to guess. It should contain a mix of uppercase letters, lowercase letters, numbers, and special characters. Strong passwords avoid common words, personal information, and predictable patterns.
+
+2. Why should passwords be unique?
+
+Passwords should be unique because if one account is compromised, attackers cannot use the same password to access other accounts. Using different passwords helps limit the damage from a data breach.
+
+3. What is Multi-Factor Authentication (MFA)?
+
+Multi-Factor Authentication (MFA) is a security method that requires users to provide two or more forms of verification before accessing an account. For example, entering a password and then confirming a code sent to a phone.
+
+4. What are the risks of password reuse?
+
+Password reuse increases security risks because if one website is hacked and the password is exposed, attackers can try the same password on other accounts. This can lead to unauthorized access to email, banking, social media, and other important accounts.
+
+Password Policy (Best Practices)
+Use passwords that are at least 12 characters long.
+Include uppercase and lowercase letters.
+Include numbers and special characters.
+Avoid using personal information such as names, birthdays, or phone numbers.
+Use a unique password for every account.
+Enable Multi-Factor Authentication (MFA) whenever possible.
+Change passwords immediately if an account is suspected to be compromised.
+Store passwords securely using a password manager.
+Do not share passwords with others.
+Avoid using common words or predictable patterns.
+
+
+Part C: Online Account Security Check
+
+| Account   | MFA Enabled? | Strong Password? | Recovery Email Configured? |
+| --------- | ------------ | ---------------- | -------------------------- |
+| Google    | Yes          | Yes              | Yes                        |
+| GitHub    | Yes          | Yes              | Yes                        |
+| Instagram | No           | Yes              | Yes                        |
+
+
+Part D: Cyber Threat Research
+
+1. Phishing
+Definition
+
+Phishing is a cyberattack where criminals pretend to be a trusted person or organization to trick users into revealing sensitive information such as passwords, bank details, or personal data.
+
+Real-World Example
+
+An attacker sends an email that appears to be from a bank asking the user to click a link and verify account details. The link leads to a fake website that steals login credentials.
+
+Prevention Methods
+Verify the sender before opening emails.
+Avoid clicking suspicious links.
+Check website URLs carefully.
+Enable Multi-Factor Authentication (MFA).
+Report suspicious messages.
+2. Malware
+Definition
+
+Malware is malicious software designed to damage systems, steal information, or gain unauthorized access to devices. Examples include viruses, worms, and spyware.
+
+Real-World Example
+
+A user downloads a free program from an untrusted website. The file secretly installs malware that records keystrokes and steals passwords.
+
+Prevention Methods
+Install reputable antivirus software.
+Keep operating systems updated.
+Download software only from trusted sources.
+Avoid opening unknown attachments.
+Regularly scan devices for threats.
+3. Ransomware
+Definition
+
+Ransomware is a type of malware that encrypts a victim's files and demands payment in exchange for restoring access.
+
+Real-World Example
+
+The 2017 WannaCry ransomware attack affected organizations worldwide, encrypting files and demanding ransom payments in cryptocurrency.
+
+Prevention Methods
+Maintain regular data backups.
+Keep software and systems updated.
+Avoid suspicious links and attachments.
+Use strong security software.
+Train users to recognize phishing attempts.
+4. Social Engineering
+Definition
+
+Social engineering is the manipulation of people into revealing confidential information or performing actions that compromise security.
+
+Real-World Example
+
+An attacker calls an employee pretending to be an IT technician and convinces the employee to reveal their login credentials.
+
+Prevention Methods
+Verify identities before sharing information.
+Follow company security procedures.
+Be cautious of urgent or unusual requests.
+Provide security awareness training.
+Never share passwords with others.
+
+5. Data Breach
+Definition
+
+A data breach occurs when unauthorized individuals gain access to confidential information such as customer records, passwords, or financial data.
+
+Real-World Example
+
+A company database is hacked, exposing customer names, email addresses, and passwords to cybercriminals.
+
+Prevention Methods
+Use strong and unique passwords.
+Enable Multi-Factor Authentication (MFA).
+Encrypt sensitive information.
+Restrict access based on job requirements.
+Regularly update and patch systems.
+
+
+Part F: Security Reflection
+# Security Reflection
+
+During this cybersecurity assessment, I identified several risks in my own digital habits. One of the main risks was using simple or easily remembered passwords for some accounts. I also realized that I did not enable Multi-Factor Authentication (MFA) on all of my online accounts. In addition, I sometimes click links in emails or messages without carefully checking whether they come from trusted sources. These habits can increase the risk of phishing attacks, unauthorized account access, and data theft.
+
+To improve my security, I plan to implement several changes immediately. First, I will create strong and unique passwords for all important accounts. Each password will be at least 12 characters long and include a combination of uppercase letters, lowercase letters, numbers, and special characters. Second, I will enable MFA on all accounts that support it, especially email, social media, and financial accounts. Third, I will regularly update my operating system and software to ensure that security vulnerabilities are patched. I will also be more cautious when opening emails, downloading files, and clicking links from unknown sources. Finally, I will consider using a password manager to securely store and manage my passwords.
+
+Cybersecurity is extremely important in today's world because people rely heavily on digital technology for communication, education, banking, shopping, and work. Cybercriminals continuously develop new methods to steal personal information, money, and sensitive data. A successful cyberattack can result in financial loss, identity theft, privacy violations, and disruption of important services. By following good cybersecurity practices, individuals and organizations can reduce risks and protect their information. Cybersecurity is not only the responsibility of security professionals but also of every user who interacts with technology. Staying informed and practicing safe online behavior helps create a safer digital environment for everyone.
+
+
